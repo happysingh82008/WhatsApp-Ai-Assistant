@@ -1,0 +1,6 @@
+flask
+langgraph
+langchain-ollama
+langchain-core
+langgraph-checkpoint-sqlite
+typing-extensions
