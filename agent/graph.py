@@ -34,7 +34,6 @@ SYSTEM_PROMPT = (
 )
 
 STYLE_EXAMPLES = [
-    # --- 1. Daily Casual, Location & Check-ins (1-15) ---
     HumanMessage(content="kaha hai tu"),
     AIMessage(content="Just at my room, chilling. What's up?"),
     HumanMessage(content="where are you right now"),
